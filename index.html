@@ -1,0 +1,429 @@
+
+<!doctype html>
+<html ⚡ lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Bacak Omuza - Giriş Yapın</title>
+  <link rel="canonical" href="https://bacakomuza.app/">
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <script async custom-element="amp-analytics" src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script>
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+
+  <meta name="description" content="Bacak Omuza giriş sayfası. En yeni HD videoları izlemek için yaş doğrulaması yapın.">
+  
+  <style amp-custom>
+    * { box-sizing: border-box; outline: none; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #000000;
+      color: #ffffff;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .fake-listing-bg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 1;
+      padding: 20px;
+      opacity: 0.4;
+      filter: blur(5px);
+      pointer-events: none;
+      overflow-y: hidden;
+    }
+
+    .fake-header {
+      height: 60px;
+      background: #1a1a1a;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      border-bottom: 1px solid #333;
+    }
+    .fake-logo-text { font-size: 1.2rem; font-weight: 700; color: #ff1a5e; }
+
+    .fake-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      padding-bottom: 100px;
+    }
+
+    .fake-card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #333;
+    }
+
+    .fake-thumb {
+      width: 100%;
+      position: relative;
+      aspect-ratio: 16/9;
+    }
+
+    .fake-thumb::after {
+      content: '▶';
+      position: absolute; top:50%; left:50%; transform:translate(-50%, -50%);
+      color: rgba(255,255,255,0.8); font-size: 24px;
+      z-index: 2;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+
+    .fake-thumb amp-img {
+        object-fit: cover;
+    }
+
+    .fake-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #eee;
+      margin: 10px 10px 5px 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      line-height: 1.3;
+    }
+    .fake-meta {
+      font-size: 0.65rem;
+      color: #888;
+      margin: 0 10px 15px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .gate-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 999;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #111;
+      width: 100%;
+      max-width: 380px;
+      padding: 45px 30px;
+      border-radius: 24px;
+      box-shadow: 0 30px 60px rgba(0,0,0,1), 0 0 0 1px rgba(255,255,255,0.1);
+      text-align: center;
+      position: relative;
+    }
+
+    .logo {
+      border-radius: 50%;
+      border: 3px solid #2a2a2a;
+      box-shadow: 0 0 25px rgba(255, 26, 94, 0.2);
+      margin-bottom: 24px;
+      background: #fff;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0 0 15px 0;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+
+    .highlight { color: #ff1a5e; text-shadow: 0 0 15px rgba(255, 26, 94, 0.3); }
+
+    p {
+      font-size: 0.95rem;
+      color: #cccccc;
+      line-height: 1.6;
+      margin: 0 0 35px 0;
+      font-weight: 400;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 18px 0;
+      background: linear-gradient(90deg, #ff1a5e 0%, #ff6b00 100%);
+      color: #ffffff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(255, 26, 94, 0.3);
+      transition: transform 0.1s;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .btn:active { transform: scale(0.98); box-shadow: 0 5px 15px rgba(255, 26, 94, 0.2); }
+
+    .footer { margin-top: 25px; font-size: 0.75rem; color: #555; font-weight: 500; }
+  </style>
+</head>
+<body>
+
+  <div class="fake-listing-bg">
+    <div class="fake-header">
+      <div class="fake-logo-text">BACAK OMUZA</div>
+    </div>
+    
+    <div class="fake-grid">
+      
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/TushyRaw-Amber-Kawaii-Anal-Crazy-Blonde-Loves-Getting-Her-Ass-Drilled.jpg" width="16" height="9" layout="responsive" alt="TushyRaw Amber Kawaii"></amp-img>
+         </div>
+         <div class="fake-title">TushyRaw - Amber Kawaii - Seks Bağımlısı Sarışın, Kıçının Delinmesini Seviyor</div>
+         <div class="fake-meta">Sarışın, Anal, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Milfy-Sierra-Spunk-Married-MILF-Gets-Her-Pussy-Worked-Out.jpg" width="16" height="9" layout="responsive" alt="Milfy Sierra Spunk"></amp-img>
+         </div>
+         <div class="fake-title">Milfy - Sierra Spunk - Evli MILF Amını Çalıştırıyor</div>
+         <div class="fake-meta">Milf, Sarışın, Olgun</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Tushy-Lumi-Ray-Anal-Crazy-Redhead-Begs-To-Be-Stretched-Out.jpg" width="16" height="9" layout="responsive" alt="Tushy Lumi Ray"></amp-img>
+         </div>
+         <div class="fake-title">Tushy - Lumi Ray - Deli Kızıl Saçlı Kadın Becerilmeyi İstiyor</div>
+         <div class="fake-meta">Sert, Genç, Anal</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Tushy-Dolly-Orchid-Petite-Hottie-Is-Crazy-For-Anal.jpg" width="16" height="9" layout="responsive" alt="Tushy Dolly Orchid"></amp-img>
+         </div>
+         <div class="fake-title">Tushy - Dolly Orchid - Minyon Hatun Anal Seks İçin Yalvarıyor</div>
+         <div class="fake-meta">Anal, Genç, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Spizoo-Eva-Nyx-Bubbly-Eva-Nyx-Receives-Cock-Tastic-Treatment-and-Facial.jpg" width="16" height="9" layout="responsive" alt="Spizoo Eva Nyx"></amp-img>
+         </div>
+         <div class="fake-title">Spizoo - Eva Nyx - Köpüklü Hatun, Muhteşem Bir Tedavi Alıyor</div>
+         <div class="fake-meta">Sarışın, Zenci, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/PornWorld-Silvia-Dellai.jpg" width="16" height="9" layout="responsive" alt="PornWorld Silvia Dellai"></amp-img>
+         </div>
+         <div class="fake-title">PornWorld - Silvia Dellai - HD Porno İzle</div>
+         <div class="fake-meta">Grup, Olgun, Gangbang</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Private-Britney-Dutch.jpg" width="16" height="9" layout="responsive" alt="Private Britney Dutch"></amp-img>
+         </div>
+         <div class="fake-title">Private - Britney Dutch - Porno İzle</div>
+         <div class="fake-meta">Sert, Anal, Genç</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Blacked-Lexi-Lore-Fit-Blonde-Lexi-Devours-His-Huge-BBC.jpg" width="16" height="9" layout="responsive" alt="Blacked Lexi Lore"></amp-img>
+         </div>
+         <div class="fake-title">Blacked - Lexi Lore - Formda Sarışın Lexi, Kocaman Yarrağı Köklüyor</div>
+         <div class="fake-meta">Zenci, Genç, Anal</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/NubileFilms-Candee-Licious-As-Sweet-As-Candee.jpg" width="16" height="9" layout="responsive" alt="NubileFilms Candee Licious"></amp-img>
+         </div>
+         <div class="fake-title">NubileFilms - Candee Licious - Şeker Kadar Tatlı Sarışın Olgun</div>
+         <div class="fake-meta">Sarışın, Olgun, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/BrattyMILF-Chloe-Amour-Working-For-Stepmom.jpg" width="16" height="9" layout="responsive" alt="BrattyMILF Chloe Amour"></amp-img>
+         </div>
+         <div class="fake-title">BrattyMILF - Chloe Amour - Üvey Annesi İçin Çalışıyor</div>
+         <div class="fake-meta">Üvey, Milf, Anal</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/DoghouseDigital-Reagan-Foxx-Mommy-Gets-Filled.jpg" width="16" height="9" layout="responsive" alt="DoghouseDigital Reagan Foxx"></amp-img>
+         </div>
+         <div class="fake-title">DoghouseDigital - Reagan Foxx - Üvey Anne Yarrağa Doyuyor</div>
+         <div class="fake-meta">Üvey, Mature, Milf</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Brazzers-Cubbi-Thompson-Nerd-Gamer-Wins-Pushy-Pussy.jpg" width="16" height="9" layout="responsive" alt="Brazzers Cubbi Thompson"></amp-img>
+         </div>
+         <div class="fake-title">Brazzers - Cubbi Thompson - Zorba Sürtüğü Kazanmak İçin Oyunda Kaybetti</div>
+         <div class="fake-meta">Sarışın, Büyük Meme, Anal</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/BlackedRaw-Roxie-Sinner-Stacked-Brunette-Loves-A-BBC-Treat.jpg" width="16" height="9" layout="responsive" alt="BlackedRaw Roxie Sinner"></amp-img>
+         </div>
+         <div class="fake-title">BlackedRaw - Roxie Sinner - Latin Bomba Zenci Yarağına Bayılıyor</div>
+         <div class="fake-meta">Latin, Zenci, Büyük Meme</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Brazzers-Kimmy-Kimm-Jade-Kimiko-Daisy-Pheonix-Bodega-Babes-Behaving-Badly.jpg" width="16" height="9" layout="responsive" alt="Brazzers Kimmy Kimm"></amp-img>
+         </div>
+         <div class="fake-title">Brazzers - Kimmy Kimm, Jade Kimiko, Daisy Pheonix - Kötü Davranan Kızlar</div>
+         <div class="fake-meta">Grup, Genç, Gangbang</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Brazzers-Ravyn-Alexa-She-Wants-All-The-Cum.jpg" width="16" height="9" layout="responsive" alt="Brazzers Ravyn Alexa"></amp-img>
+         </div>
+         <div class="fake-title">Brazzers - Ravyn Alexa - Tüm Dölleri İstiyor</div>
+         <div class="fake-meta">Esmer, Büyük Meme, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/CumSwappingSis-Isabella-Jules-Lulu-Chu-Thanksgiving-Cum-For-My-Stepsis-And-Her-Friend.jpg" width="16" height="9" layout="responsive" alt="CumSwappingSis Isabella Jules"></amp-img>
+         </div>
+         <div class="fake-title">CumSwappingSis - Isabella Jules, Lulu Chu - Üvey Kardeşim İçin Şükran Günü</div>
+         <div class="fake-meta">Asyalı, Üvey, Grup</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/DigitalPlayground-Anna-Claire-Clouds-Roxie-Sinner-Raw-Episode-2.jpg" width="16" height="9" layout="responsive" alt="DigitalPlayground Anna Claire"></amp-img>
+         </div>
+         <div class="fake-title">DigitalPlayground - Anna Claire Clouds, Roxie Sinner - Lezbiyen Çiftlerin Fantezisi</div>
+         <div class="fake-meta">Lezbiyen, Genç</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Nookies-Aleksa-Mink-The-Americanized-Wife.jpg" width="16" height="9" layout="responsive" alt="Nookies Aleksa Mink"></amp-img>
+         </div>
+         <div class="fake-title">Nookies - Aleksa Mink - Büyük Memeli Türbanlı Kucaktan İnmiyor</div>
+         <div class="fake-meta">Türbanlı, Büyük Meme</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Mommy4k-Miss-Sally-Better-Nurse.jpg" width="16" height="9" layout="responsive" alt="Mommy4k Miss Sally"></amp-img>
+         </div>
+         <div class="fake-title">Mommy4k - Bayan Sally - Daha İyi Hemşire</div>
+         <div class="fake-meta">Sarışın, Milf, Mature</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/FilthyMassage-Sara-Retali-Massaging-a-Perfect-Body-Euro-Babe.jpg" width="16" height="9" layout="responsive" alt="FilthyMassage Sara Retali"></amp-img>
+         </div>
+         <div class="fake-title">FilthyMassage - Sara Retali - Masaj Yapan Avrupalı ​​Bebek</div>
+         <div class="fake-meta">Büyük Meme, Zenci, Anal</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/PenthouseGold-Harley-Love-Boss-Babe-Fantasies.jpg" width="16" height="9" layout="responsive" alt="PenthouseGold Harley Love"></amp-img>
+         </div>
+         <div class="fake-title">PenthouseGold - Harley Love - Patron Bebeği Fantezisi</div>
+         <div class="fake-meta">Genç, Anal, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/Private-Angelica-Heaven.jpg" width="16" height="9" layout="responsive" alt="Private Angelica Heaven"></amp-img>
+         </div>
+         <div class="fake-title">Private - Angelica Heaven - Porno İzle</div>
+         <div class="fake-meta">Gangbang, Sarışın, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/SexArt-Alice-Klay-Teasing-Me.jpg" width="16" height="9" layout="responsive" alt="SexArt Alice Klay"></amp-img>
+         </div>
+         <div class="fake-title">SexArt - Alice Klay - Beni Kızdırıyor</div>
+         <div class="fake-meta">Genç, Sert, Anal</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/TabooHeat-Lilibet-Saunders-Lily-Lane-Step-Aunts-Naughty-Retreat-Parts-2-3.jpg" width="16" height="9" layout="responsive" alt="TabooHeat Lilibet Saunders"></amp-img>
+         </div>
+         <div class="fake-title">TabooHeat - Lilibet Saunders, Lily Lane - Üvey Teyzelerin Yaramazlık Zamanı</div>
+         <div class="fake-meta">Üvey, Büyük Meme, Sert</div>
+      </div>
+
+      <div class="fake-card">
+         <div class="fake-thumb">
+             <amp-img src="https://yaramazzers-ypp.xyz/2025/11/BellesaPlus-Kathryn-Mae-Lilly-Bell-The-Vacation.jpg" width="16" height="9" layout="responsive" alt="BellesaPlus Kathryn Mae"></amp-img>
+         </div>
+         <div class="fake-title">BellesaPlus – Kathryn Mae, Lilly Bell – Tatilde Seks Eğitimi</div>
+         <div class="fake-meta">Sarışın, Grup, Gangbang</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="gate-overlay">
+    <div class="card">
+      
+      <amp-img 
+        src="https://yaramazzers-ypp.xyz/icon.webp" 
+        width="84" 
+        height="84" 
+        layout="fixed" 
+        class="logo">
+      </amp-img>
+
+      <h1><span class="highlight">+18 Yaş Onayı</span></h1>
+      
+      <p>
+        Görüntülemek istediğiniz sayfa yetişkinlere yönelik materyaller içermektedir.
+        Lütfen yaşınızı doğrulayın.
+      </p>
+
+      <a href="https://dsaddggar113daasskroasflclktbktk.bacaqomuzaq3346879fassqq19.org/" class="btn">
+        18 Yaşından Büyüğüm
+      </a>
+
+      <div class="footer">
+        Bacak Omuza Porno © 2025
+      </div>
+
+    </div>
+  </div>
+
+  <amp-analytics type="gtag" data-credentials="include">
+    <script type="application/json">
+    { "vars": { "gtag_id": "G-51JRP6VGTD", "config": { "G-51JRP6VGTD": { "groups": "default" } } } }
+    </script>
+  </amp-analytics>
+
+</body>
+</html>
